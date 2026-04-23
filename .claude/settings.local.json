@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m venv venv)",
+      "Bash(venv/Scripts/pip install:*)",
+      "Bash(venv/Scripts/python -c \"import ast; ast.parse\\(open\\('app.py'\\).read\\(\\)\\); print\\('app.py OK'\\)\")",
+      "Bash(venv/Scripts/python -c \"import ast; ast.parse\\(open\\('reviewer.py'\\).read\\(\\)\\); print\\('reviewer.py OK'\\)\")",
+      "Bash(venv/Scripts/python -c \"import ast; ast.parse\\(open\\('prompts.py'\\).read\\(\\)\\); print\\('prompts.py OK'\\)\")"
+    ]
+  }
+}
